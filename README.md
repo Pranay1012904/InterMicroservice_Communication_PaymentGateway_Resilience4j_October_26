@@ -1,6 +1,6 @@
 # Enterprise Microservices System (Spring Boot)
 
-A scalable, resilient microservices architecture built with **Spring Boot** and **Gradle** that manages Employee and Department entities, supports secure inter-service communication, implements fault tolerance via **Resilience4j**, and integrates **Razorpay** for payment processing.
+A scalable, resilient microservices architecture built with **Spring Boot** and **Gradle** that manages Employee and Department entities, supports secure inter-service communication, implements fault tolerance via **Resilience4j**, and integrates **Razorpay** for payment process.
 
 ---
 
