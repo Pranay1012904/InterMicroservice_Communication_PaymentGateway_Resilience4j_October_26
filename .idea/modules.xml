@@ -7,6 +7,8 @@
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/department.test.iml" filepath="$PROJECT_DIR$/.idea/modules/department.test.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/employee.main.iml" filepath="$PROJECT_DIR$/.idea/modules/employee.main.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/employee.test.iml" filepath="$PROJECT_DIR$/.idea/modules/employee.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/paymentgateway.main.iml" filepath="$PROJECT_DIR$/.idea/modules/paymentgateway.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/paymentgateway.test.iml" filepath="$PROJECT_DIR$/.idea/modules/paymentgateway.test.iml" />
     </modules>
   </component>
 </project>
