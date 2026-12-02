@@ -45,7 +45,7 @@ public class OrderControllerTest {
     }
 
     @Test
-    @DisplayName("GET /payment/api/ - Should return index view")
+    @DisplayName("GET /payment/api/ - It Should return index view")
     void testInit_ReturnsIndexView() throws Exception {
         mockMvc.perform(get("/payment/api/"))
                 .andExpect(status().isOk())
